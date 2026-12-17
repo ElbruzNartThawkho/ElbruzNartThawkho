@@ -1,6 +1,6 @@
 <div align="center">
-<h1>Elbruz Nart Şuruh</h1>
-<p><strong>Computer Engineer &amp; Unity VR Developer</strong> · M.Sc. Candidate</p>
+<h1 align="center"><img src="https://raw.githubusercontent.com/ElbruzNartThawkho/TeknokentEgitim2026/main/readme-banner/title.svg" height="75" align="absmiddle" alt="Elbruz Nart Şuruh" /></h1>
+<p><strong>Computer Engineer &amp; Unity VR Developer</strong> · M.Sc. Candidate<br /><sub>Circassian family name: <strong>Thawkho</strong></sub></p>
 
 <p>
 <a href="https://www.linkedin.com/in/elbruznartthawkho1864/"><img src="https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZiI%2BPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMiAwaDEyYTIgMiAwIDAgMSAyIDJ2MTJhMiAyIDAgMCAxLTIgMkgyYTIgMiAwIDAgMS0yLTJWMmEyIDIgMCAwIDEgMi0yek0yLjQgMy44YTEuNCAxLjQgMCAxIDAgMi44IDAgMS40IDEuNCAwIDEgMC0yLjggMHpNMi42IDYuNEg1djcuMkgyLjZ6TTYuNSA2LjRoMi4zdjFjLjYtLjggMS41LTEuMiAyLjQtMS4yIDEuNiAwIDIuNCAxLjIgMi40IDMuM3Y0LjFoLTIuM1Y5LjljMC0xLS40LTEuNi0xLjMtMS42LS45IDAtMS4yLjYtMS4yIDEuNnYzLjdINi41eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
@@ -15,10 +15,10 @@
 <a href="https://www.facebook.com/elbruz.suruh/"><img src="https://img.shields.io/badge/Facebook-18181b?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/ElbruzNartThawkho/HamsterBall3D/refs/heads/main/Assets/github.png" width="704" alt="A bearded Snorlax with earphones, sleeping in a forest" />
+<img src="https://raw.githubusercontent.com/ElbruzNartThawkho/TeknokentEgitim2026/main/readme-banner/banner.webp" width="100%" alt="Elbruz driving a black Mazda 3 with a Circassian flag in the rear window and Mount Elbrus behind" />
 </div>
 
-## 👋 About
+### 👋 <img src="https://raw.githubusercontent.com/ElbruzNartThawkho/TeknokentEgitim2026/main/readme-banner/h-about.svg" height="33" align="absmiddle" alt="About" />
 
 #### 🥽 VR & Training Simulations
 
@@ -49,7 +49,9 @@ Bir dönem freelance olarak bir organizasyon şirketinde konserler, stand-up gö
 
 </details>
 
-## 📚 Teaching material
+<p align="center"><img src="https://raw.githubusercontent.com/ElbruzNartThawkho/TeknokentEgitim2026/main/readme-banner/divider.png" width="100%" alt="" /></p>
+
+### 📚 <img src="https://raw.githubusercontent.com/ElbruzNartThawkho/TeknokentEgitim2026/main/readme-banner/h-teaching.svg" height="39" align="absmiddle" alt="Teaching material" />
 
 <a href="https://github.com/ElbruzNartThawkho/TeknokentEgitim2026"><img src="https://raw.githubusercontent.com/ElbruzNartThawkho/TeknokentEgitim2026/HEAD/Sunum/img/slaytlar/01.jpg" width="320" align="right" alt="First slide of the Teknokent 2026 Unity training" /></a>
 
@@ -67,7 +69,9 @@ Earlier years: [2025](https://github.com/ElbruzNartThawkho/TeknokentEgitim2025) 
 
 More on my Unity tutorial channel, **[ESC](https://www.youtube.com/@esc1864)**.
 
-## 🛠️ Stack
+<p align="center"><img src="https://raw.githubusercontent.com/ElbruzNartThawkho/TeknokentEgitim2026/main/readme-banner/divider-band.png" width="100%" alt="" /></p>
+
+### 🛠️ <img src="https://raw.githubusercontent.com/ElbruzNartThawkho/TeknokentEgitim2026/main/readme-banner/h-stack.svg" height="37" align="absmiddle" alt="Stack" />
 
 <table>
 <tr><td><strong>Engine &amp; XR</strong></td><td><code>Unity 6</code> <code>C#</code> <code>VR / XR</code> <code>Shader Graph</code></td></tr>
@@ -79,7 +83,7 @@ More on my Unity tutorial channel, **[ESC](https://www.youtube.com/@esc1864)**.
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ElbruzNartThawkho&layout=compact&theme=dark&hide=html&hide_border=true" alt="Most used languages" />
 </p>
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/ElbruzNartThawkho/TeknokentEgitim2026/main/readme-banner/divider-band.png" width="100%" alt="" /></p>
 
 <div align="center">
 <p>
